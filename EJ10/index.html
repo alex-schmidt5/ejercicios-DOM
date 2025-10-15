@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10 - Mini Kanban</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h2>Mini Kanban</h2>
+
+    <form id="form">
+        <input type="text" id="tarea" placeholder="Nueva tarea">
+        <button type="submit">Agregar</button>
+    </form>
+
+    <div class="tablero">
+        <div class="columna" data-col="pendiente">
+            <h3>Pendiente</h3>
+            <div class="lista" id="pendiente"></div>
+        </div>
+        <div class="columna" data-col="progreso">
+            <h3>En progreso</h3>
+            <div class="lista" id="progreso"></div>
+        </div>
+        <div class="columna" data-col="hecho">
+            <h3>Hecho</h3>
+            <div class="lista" id="hecho"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

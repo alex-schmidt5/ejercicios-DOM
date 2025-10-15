@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 - Tabla dinámica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h2>Tabla Dinámica con Orden</h2>
+
+    <form id="form">
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="number" id="edad" placeholder="Edad">
+        <button type="submit">Agregar</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th data-col="nombre">Nombre (invertir)</th>
+                <th data-col="edad">Edad (invertir)</th>
+            </tr>
+        </thead>
+        <tbody id="tabla-body"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
